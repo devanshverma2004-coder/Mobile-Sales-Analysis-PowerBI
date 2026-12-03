@@ -78,27 +78,6 @@ The dashboard provides insights into revenue, sales quantity, transactions, mobi
 - **Data Analytics** – Sales performance and trend analysis.
 - **Business Intelligence** – Interactive reporting and insights.
 
-## 📂 Project Structure
-
-```text
-Mobile-Sales-Analysis-PowerBI/
-│
-├── Dashboard/
-│   ├── dashboard-overview.webp
-│   ├── mtd-report.webp
-│   └── yearly-comparison.webp
-│
-├── Data/
-│   └── Mobile-Sales-Data-Public.xlsx
-│
-├── PowerBI/
-│   └── Mobile-Sales-Dashboard.pbix
-│
-├── Documentation/
-│   └── Data-Dictionary.md
-│
-└── README.md
-```
 
 ## 📊 Dataset Information
 
